@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/gif-practice-http/static/css/main.e6c13ad2.css",
+    "main.js": "/gif-practice-http/static/js/main.527a09c8.js",
+    "index.html": "/gif-practice-http/index.html",
+    "main.e6c13ad2.css.map": "/gif-practice-http/static/css/main.e6c13ad2.css.map",
+    "main.527a09c8.js.map": "/gif-practice-http/static/js/main.527a09c8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.527a09c8.js"
+  ]
+}
